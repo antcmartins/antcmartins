@@ -1,37 +1,33 @@
-# Hi, I'm António Martins 👋
+# António Martins
 
-Full-stack developer with a strong focus on **real-world systems**, **infrastructure**, and **product-driven software**.
+**Full-Stack Developer & DevOps Engineer**
 
-I enjoy building things end-to-end — from backend logic and databases to deployment, automation, and long-term maintenance.
+Build. Automate. Deploy. Maintain.
+
+I'm passionate about building software, designing infrastructure,
+and automating the processes that connect them.
+
+From application development to cloud infrastructure, I focus on
+building secure, reliable, scalable, and maintainable systems.
+
+Technology has been part of me for as long as I can remember.
+It feels like data flowing through networks is the blood
+running through my veins.
+
+---
+
+## What I Do
+
+- Full-Stack Development
+- Cloud Infrastructure & Architecture
+- Infrastructure as Code
+- CI/CD & Automation
+- Containerization & Orchestration
+- System Administration & Monitoring
+- Security & Performance Optimization
 
 
-***I’ve been passionate about technology for as long as I can remember.***  
-***It’s as if the data flowing through networks is the blood running through my veins.***
+---
 
-
-### 🛠 Tech Stack
-
-#### 🧠 Programming Languages
-[![Languages](https://skillicons.dev/icons?i=js,ts,python&theme=dark&size=42)](https://skillicons.dev)
-
-#### 🎨 Frontend
-[![Frontend](https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark&size=42)](https://skillicons.dev)
-
-#### ⚙️ Backend & Infrastructure
-[![Backend](https://skillicons.dev/icons?i=raspberrypi,aws,nodejs,express,postgres,docker,linux,nginx&theme=dark&size=42)](https://skillicons.dev)
-
-#### 🛠 Tools & Platforms
-[![Tools](https://skillicons.dev/icons?i=obsidian,git,github,vscode&theme=dark&size=42)](https://skillicons.dev)
-## 🚀 What I build
-
-- **Business & POS systems**  
-  Node.js · PostgreSQL · REST APIs · Authentication · Reporting
-
-- **Web & mobile apps**  
-  HTML · CSS · JavaScript · React · React Native (Expo)
-
-- **AI & tooling**  
-  Chatbots · API integrations · Automation scripts
-
-  
+*Always building. Always learning.*
 
